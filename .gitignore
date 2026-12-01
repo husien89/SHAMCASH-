@@ -1,28 +1,64 @@
-# Python
+# __pycache__
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Virtual environments
+# Virtual Environment
 .venv/
 venv/
+ENV/
 env/
 
-# Environments / secrets
-.env
-
-# Tool caches
-.mypy_cache/
-.ruff_cache/
-.pytest_cache/
-
-# Flet
-.flet/
-build/
-storage/
-
 # IDE
-.idea/
 .vscode/
-
-# macOS
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Uploads / Generated
+src/static/uploads/
+src/static/generated/
+src/static/preview/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
